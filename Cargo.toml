@@ -6,6 +6,11 @@ license = "MIT OR Apache-2.0"
 repository = "https://github.com/SuperInstance/algtop-rs"
 description = "Algebraic topology in Rust — simplicial homology, cohomology, Mayer-Vietoris, homotopy groups, CW complexes"
 
+homepage = "https://github.com/SuperInstance/algtop-rs"
+documentation = "https://docs.rs/algtop-rs"
+readme = "README.md"
+keywords = ["algtop", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
 serde = { version = "1", features = ["derive"] }
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
